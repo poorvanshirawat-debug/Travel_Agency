@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skywings Tours</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="tour.css">
+</head>
+
+<body>
+  <nav class="tour-nav">
+    <a class="logo" href="#">Skywings</a>
+    <ul class="tour-menu">
+      <li><b><a href="new.html">HOME</a></b></li>
+        <li><b><a href="#about">ABOUT</a></b></li>
+        <li><b><a href="#package">PACKAGE</a></b></li>
+        <li><b><a href="#contact">CONTACT</a></b></li>
+        <li><b><a href="book.html">BOOK TRIP</a></b></li>
+      </ul>
+      
+    </ul>
+    <button class="btn" href="book.html">Book Now</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="tour-hero">
+    <div class="tour-hero-content">
+      <h1>Explore the World With Expertly Crafted Tours</h1>
+      <p>
+        Personalized journeys, expert guides, and unforgettable memories—designed especially for you.
+      </p>
+      <button class="btn">Start Your Journey</button>
+    </div>
+    <img src="header.png" class="tour-hero-img" alt="">
+  </header>
+
+  <!-- BOOKING TIMELINE -->
+  <section class="section-container timeline">
+    <h2 class="section-header">Booking Process Timeline</h2>
+    <p class="section-description">Plan your trip in 4 easy steps</p>
+
+    <div class="timeline-grid">
+      <div class="timeline-card">
+        <span><i class="ri-search-eye-line"></i></span>
+        <h4>1. Discover</h4>
+        <p>Browse through our curated tour packages and find the perfect match.</p>
+      </div>
+
+      <div class="timeline-card">
+        <span><i class="ri-edit-2-line"></i></span>
+        <h4>2. Customize</h4>
+        <p>Add your preferences, choose dates, and tailor your itinerary.</p>
+      </div>
+
+      <div class="timeline-card">
+        <span><i class="ri-bank-card-line"></i></span>
+        <h4>3. Book</h4>
+        <p>Easy and secure payments with instant confirmation and details.</p>
+      </div>
+
+      <div class="timeline-card">
+        <span><i class="ri-plane-takeoff-line"></i></span>
+        <h4>4. Travel</h4>
+        <p>Fly and enjoy premium service with expert local guides.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ITINERARY SECTION -->
+  <section class="section-container itinerary">
+    <h2 class="section-header">Tailored Itineraries</h2>
+    <p class="section-description">Pick your travel style below</p>
+
+    <div class="itinerary-tabs">
+      <button class="tab-btn active" data-tab="adventure">Adventure</button>
+      <button class="tab-btn" data-tab="luxury">Luxury</button>
+      <button class="tab-btn" data-tab="cultural">Cultural</button>
+    </div>
+
+    <div class="itinerary-content">
+
+      <div class="tab-content active" id="adventure">
+        <ul>
+          <li>Trekking in the Himalayas</li>
+          <li>Scuba diving in Bali</li>
+          <li>Skydiving in Dubai</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="luxury">
+        <ul>
+          <li>5-Star Resorts & Spas</li>
+          <li>Luxury Desert Safari</li>
+          <li>VIP Private Tours</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="cultural">
+        <ul>
+          <li>Temples of Kyoto</li>
+          <li>Museums of Rome</li>
+          <li>Historic Old Delhi Walk</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERT GUIDES -->
+  <section class="section-container guides">
+    <h2 class="section-header">Expert Local Guides</h2>
+    <p class="section-description">Meet the people who bring destinations to life</p>
+
+    <div class="guide-grid">
+      <div class="guide-card">
+        <img src="guide1.jpg">
+        <h4>Maria Rossi</h4>
+        <p>Europe Specialist</p>
+      </div>
+
+      <div class="guide-card">
+        <img src="guide2.jpg">
+        <h4>Kenji Takahashi</h4>
+        <p>Japan Cultural Expert</p>
+      </div>
+
+      <div class="guide-card">
+        <img src="guide3.jpg">
+        <h4>Lucas Ferreira</h4>
+        <p>Adventure Guide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATTRACTION SPOTS -->
+  <section class="section-container attractions">
+    <h2 class="section-header">Top Attraction Spots</h2>
+    <p class="section-description">Must-visit highlights included in our tours</p>
+
+    <div class="attraction-grid">
+      <div class="attraction-card">
+        <img src="spot1.jpg">
+        <h4>Eiffel Tower</h4>
+      </div>
+
+      <div class="attraction-card">
+        <img src="spot2.jpg">
+        <h4>Mount Fuji</h4>
+      </div>
+
+      <div class="attraction-card">
+        <img src="spot3.jpg">
+        <h4>Bali Beaches</h4>
+      </div>
+
+      <div class="attraction-card">
+        <img src="spot4.jpg">
+        <h4>New York Skyline</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer class="tour-footer">
+    <p>© 2024 Skywings Tours. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="tourjs.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="booking.css" />
+    <title>SkyWings Booking</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo"><a href="#" class="logo">SkyWings</a></div>
+        <div class="nav__menu__btn" id="menu-btn"><i class="ri-menu-line"></i></div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Tours</a></li>
+        <li><a href="#">Booking</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <header>
+      <div class="header__container">
+        <div class="header__content">
+          <p>Plan Your Dream Trip</p>
+          <h1>SkyWings Multi-Step Booking</h1>
+          <button class="btn next-btn" onclick="goToStep(1)">Start Booking</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- STEP INDICATORS -->
+    <section class="section__container">
+      <div class="step-indicator">
+        <div id="indicator-1" class="step active">Flight</div>
+        <div id="indicator-2" class="step">Hotel</div>
+        <div id="indicator-3" class="step">Itinerary</div>
+        <div id="indicator-4" class="step">Summary</div>
+      </div>
+    </section>
+
+    <!-- STEP 1: Flight Booking -->
+    <section class="section__container step-section active" id="step-1">
+      <h2 class="section__header">Book Your Flight</h2>
+      <p class="section__description">Find the best flights for your journey</p>
+      <div class="booking-grid">
+        <div class="booking-card">
+          <input type="text" id="from" placeholder="From" />
+          <input type="text" id="to" placeholder="To" />
+          <input type="date" id="date" />
+          <button class="btn" onclick="searchFlights()">Search Flights</button>
+          <div id="flight-results" class="results"></div>
+        </div>
+      </div>
+      <div class="step-buttons">
+        <button class="btn next-btn" onclick="goToStep(2)">Next</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: Hotel Booking -->
+    <section class="section__container step-section" id="step-2">
+      <h2 class="section__header">Book Your Hotel</h2>
+      <p class="section__description">Select the best stay for your trip</p>
+      <div class="booking-grid">
+        <div class="booking-card">
+          <input type="text" id="hotel-city" placeholder="City" />
+          <input type="number" id="hotel-nights" placeholder="Nights" min="1" />
+          <button class="btn" onclick="searchHotels()">Search Hotels</button>
+          <div id="hotel-results" class="results"></div>
+        </div>
+      </div>
+      <div class="step-buttons">
+        <button class="btn back-btn" onclick="goToStep(1)">Back</button>
+        <button class="btn next-btn" onclick="goToStep(3)">Next</button>
+      </div>
+    </section>
+
+    <!-- STEP 3: Itinerary Timeline -->
+    <section class="section__container step-section" id="step-3">
+      <h2 class="section__header">Plan Your Itinerary</h2>
+      <p class="section__description">Add your activities and events</p>
+      <div class="booking-grid">
+        <div class="booking-card">
+          <input type="time" id="event-time" placeholder="Time" />
+          <input type="text" id="event-activity" placeholder="Activity" />
+          <button class="btn" onclick="addTimeline()">Add Event</button>
+          <div id="timeline" class="timeline"></div>
+        </div>
+      </div>
+      <div class="step-buttons">
+        <button class="btn back-btn" onclick="goToStep(2)">Back</button>
+        <button class="btn next-btn" onclick="goToStep(4); buildSummary()">Next</button>
+      </div>
+    </section>
+
+    <!-- STEP 4: Summary & Confirmation -->
+    <section class="section__container step-section" id="step-4">
+      <h2 class="section__header">Summary & Confirm</h2>
+      <p class="section__description">Review your booking before confirming</p>
+      <div class="booking-grid">
+        <div id="final-summary" class="booking-card summary-card"></div>
+      </div>
+      <div class="step-buttons">
+        <button class="btn back-btn" onclick="goToStep(3)">Back</button>
+        <button class="btn" onclick="completeBooking()">Confirm Booking</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo"><a href="#" class="logo">SkyWings</a></div>
+          <p>Travel the world with SkyWings. Seamless planning, unforgettable experiences.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="booking.js"></script>
+  </body>
+</html>

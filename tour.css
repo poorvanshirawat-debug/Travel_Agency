@@ -1,0 +1,220 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #222;
+}
+
+.section-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 80px auto;
+}
+
+.section-header {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.section-description {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  opacity: 0.9;
+}
+
+/* NAVBAR */
+.tour-nav {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #007bff;
+}
+
+.tour-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.tour-menu a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.tour-menu .active,
+.tour-menu a:hover {
+  color: #007bff;
+}
+
+/* HERO */
+.tour-hero {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 60px 40px;
+  background: #eef7ff;
+}
+
+.tour-hero-content {
+  flex: 1;
+}
+
+.tour-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.tour-hero-content p {
+  color: #555;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.tour-hero-img {
+  width: 450px;
+}
+
+/* TIMELINE */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.timeline-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.timeline-card span {
+  font-size: 40px;
+  color: #007bff;
+}
+
+.timeline-card:hover {
+  transform: translateY(-8px);
+  border-color: #007bff;
+}
+
+/* ITINERARY */
+.itinerary-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tab-btn {
+  padding: 10px 22px;
+  background: #fff;
+  border: 2px solid #007bff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: #fff;
+}
+
+.tab-content {
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* GUIDES */
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.guide-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.guide-card img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* ATTRACTIONS */
+.attraction-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.attraction-card {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.attraction-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.attraction-card:hover {
+  transform: scale(1.04);
+}
+
+/* FOOTER */
+.tour-footer {
+  text-align: center;
+  padding: 25px;
+  background: #007bff;
+  color: white;
+}

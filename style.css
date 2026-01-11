@@ -1,0 +1,620 @@
+/* Google Fonts Import */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Ubuntu:wght@400;500;700&display=swap");
+
+:root {
+  --primary-color: #2095ae;
+  --white-color: #fff;
+  --light-gray-color: #ddd;
+  --blue-color: ;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+html {
+  font-size: 16px;
+}
+
+/* ==========================Utility Classes Start========================== */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+}
+
+.heading-normal-txt {
+  font-size: 1rem;
+  letter-spacing: 6px;
+  color: var(--primary-color);
+}
+
+.headings {
+  font-size: 3rem;
+  font-family: "ubuntu";
+  padding-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+.headings span {
+  color: var(--primary-color);
+}
+
+.secondary-headings {
+  font-size: 2.5rem;
+  font-family: "ubuntu";
+  padding: 1rem 0;
+}
+
+.lead {
+  font-size: 1.1rem;
+  line-height: 2;
+  text-align: justify;
+}
+
+.primary-btn {
+  width: 50%;
+  outline: none;
+  background-color: var(--primary-color);
+  border: none;
+  padding: 0.7rem;
+  font-size: 1.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins, Arial;
+}
+
+body{
+  background:#eef5ff;
+}
+
+/* NAVBAR */
+nav{
+  background:#002855;
+  color:white;
+  padding:12px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:white;
+  margin-left:12px;
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover{
+  text-decoration:underline;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:40px;
+  background:linear-gradient(120deg,#0077b6,#00b4d8);
+  color:white;
+}
+.hero input{
+  margin-top:14px;
+  padding:10px;
+  width:40%;
+  border-radius:20px;
+  border:none;
+}
+
+/* MAIN LAYOUT */
+.main{
+  display:flex;
+}
+
+/* LEFT SIDEBAR */
+.sidebar{
+  width:25%;
+  padding:10px;
+}
+
+.card{
+  background:white;
+  padding:12px;
+  margin-bottom:12px;
+  border-radius:10px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+
+/* RIGHT CONTENT */
+.content{
+  width:75%;
+  padding:10px;
+}
+
+#map{
+  height:340px;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+button{
+  padding:12px 18px;
+  border:none;
+  cursor:pointer;
+  background:#023e8a;
+  color:white;
+  border-radius:30px;
+  font-size:15px;
+  transition:0.25s ease;
+  width:100%;
+  margin-top:6px;
+  box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+/* hover feedback */
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 14px rgba(0,0,0,.2);
+}
+
+/* click feedback */
+button:active{
+  transform:scale(.95);
+}
+
+/* accessibility */
+button:focus{
+  outline:3px solid #48cae4;
+}
+
+/* mobile friendly tap size */
+@media(max-width:768px){
+  button{
+    font-size:16px;
+    padding:14px 22px;
+  }
+}
+
+/* GALLERY */
+.gallery{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.gallery img{
+  width:140px;
+  height:100px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* POPULAR PLACES */
+.popular{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.popular .place{
+  background:white;
+  width:170px;
+  padding:10px;
+  border-radius:12px;
+  box-shadow:0 0 6px rgba(0,0,0,.1);
+}
+
+/* RESPONSIVE LAYOUT */
+@media(max-width:900px){
+  .main{
+    flex-direction:column;
+  }
+
+  .sidebar, .content{
+    width:100%;
+  }
+
+  .hero input{
+    width:85%;
+  }
+
+  nav{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+button{
+  position:relative;
+  overflow:hidden;
+}
+
+.ripple{
+  position:absolute;
+  width:100px;
+  height:100px;
+  background:rgba(255,255,255,.4);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:ripple .4s linear;
+  top:50%;
+  left:50%;
+}
+
+@keyframes ripple{
+  from{opacity:1; transform:scale(0);}
+  to{opacity:0; transform:scale(2);}
+}
+
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 30px;
+  background:#002855;
+  color:white;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:15px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.nav-links a:hover{
+  text-decoration:underline;
+}
+
+/* HERO */
+.hero{
+  height:70vh;
+  background:url('https://images.unsplash.com/photo-1508264165352-258859e62245?w=1200') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-content{
+  text-align:center;
+  background:rgba(0,0,0,0.55);
+  color:white;
+  padding:30px;
+  border-radius:12px;
+}
+
+.search-box{
+  margin-top:10px;
+  width:60%;
+  padding:10px;
+  border-radius:20px;
+  border:none;
+  outline:none;
+}
+
+/* BUTTON */
+.primary-btn{
+  margin-top:12px;
+  padding:10px 18px;
+  border:none;
+  background:#00b4d8;
+  color:white;
+  border-radius:20px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.primary-btn:hover{
+  background:#0096c7;
+  transform:scale(1.05);
+}
+
+/* FEATURES */
+.features-section{
+  text-align:center;
+  padding:30px;
+}
+
+.features{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  justify-content:center;
+}
+
+.feature-card{
+  background:white;
+  padding:14px;
+  width:200px;
+  border-radius:12px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* TESTIMONIALS */
+.testimonials{
+  background:#f7f9ff;
+  padding:30px;
+  text-align:center;
+}
+
+.reviews{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.review-card{
+  background:white;
+  padding:14px;
+  width:220px;
+  border-radius:12px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+
+/* FOOTER */
+footer{
+  background:#001d3d;
+  color:white;
+  text-align:center;
+  padding:12px;
+  margin-top:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero-content{
+    width:90%;
+  }
+
+  .search-box{
+    width:85%;
+  }
+}
+
+/* PAGE HEADER */
+.page-header{
+  text-align:center;
+  padding:25px;
+  background:#f1f6ff;
+}
+
+.page-header input{
+  width:60%;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #aaa;
+  margin-top:10px;
+}
+
+/* FILTER BUTTONS */
+.filters{
+  text-align:center;
+  margin-top:10px;
+}
+
+.filter-btn{
+  margin:4px;
+  padding:8px 14px;
+  border:none;
+  border-radius:20px;
+  background:#0077b6;
+  color:white;
+  cursor:pointer;
+}
+.filter-btn:hover{
+  background:#00b4d8;
+}
+
+/* GRID OF CARDS */
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+  padding:15px;
+}
+
+.dest-card{
+  width:230px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+  padding:10px;
+  text-align:center;
+  transition:.3s;
+}
+
+.dest-card:hover{
+  transform:scale(1.03);
+}
+
+.dest-card img{
+  width:100%;
+  height:130px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+/* TRIP PLANNER LAYOUT */
+.planner-layout{
+  display:flex;
+  min-height:70vh;
+}
+
+.sidebar{
+  width:28%;
+  padding:10px;
+}
+
+.content{
+  width:72%;
+  padding:10px;
+}
+
+#map{
+  height:65vh;
+  border-radius:12px;
+}
+
+/* cards already defined previously — reused */
+
+/* ABOUT SECTION */
+.about-section{
+  padding:25px;
+  text-align:center;
+}
+
+.about-cards{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+
+.about-card{
+  background:white;
+  width:220px;
+  padding:12px;
+  border-radius:12px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+
+/* CONTACT SECTION */
+.contact-section{
+  padding:25px;
+  background:#f7f9ff;
+  text-align:center;
+}
+
+.contact-box{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+
+/* form */
+#contactForm{
+  display:flex;
+  flex-direction:column;
+  width:260px;
+  gap:8px;
+}
+
+#contactForm input,
+#contactForm textarea{
+  padding:8px;
+  border-radius:8px;
+  border:1px solid #aaa;
+}
+
+#contactForm button{
+  padding:10px;
+  border:none;
+  border-radius:20px;
+  background:#0077b6;
+  color:white;
+  cursor:pointer;
+}
+
+/* info card */
+.contact-info{
+  width:260px;
+  background:white;
+  padding:12px;
+  border-radius:12px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+/* Better Planner Layout */
+.planner-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+#map {
+    height: 600px;
+    width: 100%;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    z-index: 1; /* Fix for leaflet overlapping nav */
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #002855;
+    font-size: 1.1rem;
+}
+
+.itinerary-ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.itinerary-ul li {
+    background: #f0f4f8;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    border-left: 4px solid #00b4d8;
+}
+
+.btn-group {
+    display: flex;
+    gap: 5px;
+}
+
+.voice-btn {
+    background: #e63946 !important;
+}
+
+@media (max-width: 900px) {
+    .planner-layout {
+        grid-template-columns: 1fr;
+    }
+}
